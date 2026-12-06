@@ -6,7 +6,7 @@
 
 <img src="./assets/languages.svg" alt="Languages" width="100%" />
 
-<img src="https://skillicons.dev/icons?i=php,mysql,java,js,html,css,cs,lua&theme=light&perline=8" alt="PHP, MySQL, Java, JavaScript, HTML, CSS, C#, Lua" />
+<img src="https://skillicons.dev/icons?i=php,mysql,java,js,html,css,cs,lua&theme=light&perline=8" alt="PHP, MySQL, Java, JavaScript, HTML, CSS, C#, Lua" width="320" />
 
 <br/><br/>
 
@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=sherieannsalor&background=F4EEDC&ring=C0392B&fire=C0392B&currStreakLabel=C0392B&sideLabels=3B2F2F&currStreakNum=3B2F2F&sideNums=3B2F2F&dates=3B2F2F&border=3B2F2F&border_radius=0&stroke=3B2F2F" alt="GitHub streak" width="480" />
+<img src="https://streak-stats.demolab.com?user=sherieannsalor&background=F4EEDC&ring=C0392B&fire=C0392B&currStreakLabel=C0392B&sideLabels=3B2F2F&currStreakNum=3B2F2F&sideNums=3B2F2F&dates=3B2F2F&border=3B2F2F&border_radius=0&stroke=3B2F2F" alt="GitHub streak" width="400" />
 
 <br/>
 
@@ -26,6 +26,6 @@
 
 <br/>
 
-<img src="https://ghchart.rshah.org/7DAA3F/sherieannsalor" alt="Contribution heatmap" width="90%" />
+<img src="https://ghchart.rshah.org/7DAA3F/sherieannsalor" alt="Contribution heatmap" width="68%" />
 
 </div>
