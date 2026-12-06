@@ -1,15 +1,32 @@
+<div align="center">
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/share/14oEQci5Akf/?mibextid=wwXIfr) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/rxdbsm?stkn=dHd1ajIwaHQ5d2sz&utm_source=qr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sherie-ann-mercader-salor-46850a3a0?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+<img src="./assets/title.svg" alt="HI! I'm Sav" width="100%" />
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sherieannmercadersalor-gif&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sherieannmercadersalor-gif&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sherieannmercadersalor-gif&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="./assets/about.svg" alt="About me" width="100%" />
 
----
-[![](https://komarev.com/ghpvc/?username=sherieannmercadersalor-gif&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="./assets/languages.svg" alt="Languages" width="100%" />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="https://skillicons.dev/icons?i=php,mysql,java,js,html,css,cs,lua&theme=light&perline=8" alt="PHP, MySQL, Java, JavaScript, HTML, CSS, C#, Lua" />
+
+<br/><br/>
+
+<img src="./assets/stats.svg" alt="GitHub stats" width="100%" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&title_color=C0392B&icon_color=7DAA3F&text_color=3B2F2F&bg_color=F4EEDC&border_color=3B2F2F&border_radius=0" alt="GitHub stats" width="48%" />
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&background=F4EEDC&ring=C0392B&fire=C0392B&currStreakLabel=C0392B&sideLabels=3B2F2F&currStreakNum=3B2F2F&sideNums=3B2F2F&dates=3B2F2F&border=3B2F2F&border_radius=0&stroke=3B2F2F" alt="GitHub streak" width="48%" />
+
+<br/><br/>
+
+<img src="./assets/heatmap.svg" alt="Commit heatmap" width="100%" />
+
+<br/>
+
+<img src="https://ghchart.rshah.org/7DAA3F/YOUR_USERNAME" alt="Contribution heatmap" width="90%" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=F4EEDC&color=C0392B&line=C0392B&point=3B2F2F&area=true&area_color=7DAA3F&title_color=C0392B&hide_border=true" alt="Contribution activity graph" width="95%" />
+
+</div>
