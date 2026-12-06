@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="./assets/title.svg" alt="HI! I'm Sav" width="100%" />
+<img src="./assets/win-title.svg" alt="HI! I'm Sav" width="100%" />
 
-<img src="./assets/about.svg" alt="About me" width="100%" />
+<img src="./assets/win-about.svg" alt="About me" width="100%" />
 
-<img src="./assets/languages.svg" alt="Languages" width="100%" />
+<img src="./assets/win-languages.svg" alt="Languages" width="100%" />
 
 <img src="https://skillicons.dev/icons?i=php,mysql,java,js,html,css,cs,lua&theme=light&perline=8" alt="PHP, MySQL, Java, JavaScript, HTML, CSS, C#, Lua" width="320" />
 
 <br/><br/>
 
-<img src="./assets/stats.svg" alt="GitHub stats" width="100%" />
+<img src="./assets/win-stats.svg" alt="GitHub stats" width="100%" />
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 <br/><br/>
 
-<img src="./assets/heatmap.svg" alt="Commit heatmap" width="100%" />
+<img src="./assets/win-heatmap.svg" alt="Commit heatmap" width="100%" />
 
 <br/>
 
