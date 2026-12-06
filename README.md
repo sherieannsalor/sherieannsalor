@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="./assets/title.svg" alt="HI! I'm Sav" width="600" />
+<img src="./assets/title.svg" alt="HI! I'm Sav" width="100%" />
 
-<img src="./assets/about.svg" alt="About me" width="600" />
+<img src="./assets/about.svg" alt="About me" width="100%" />
 
-<img src="./assets/languages.svg" alt="Languages" width="600" />
+<img src="./assets/languages.svg" alt="Languages" width="100%" />
 
-<img src="https://skillicons.dev/icons?i=php,mysql,java,js,html,css,cs,lua&theme=light&perline=8" alt="PHP, MySQL, Java, JavaScript, HTML, CSS, C#, Lua" width="380" />
+<img src="https://skillicons.dev/icons?i=php,mysql,java,js,html,css,cs,lua&theme=light&perline=8" alt="PHP, MySQL, Java, JavaScript, HTML, CSS, C#, Lua" />
 
 <br/><br/>
 
-<img src="./assets/stats.svg" alt="GitHub stats" width="600" />
+<img src="./assets/stats.svg" alt="GitHub stats" width="100%" />
 
 <br/>
 
@@ -22,10 +22,10 @@
 
 <br/><br/>
 
-<img src="./assets/heatmap.svg" alt="Commit heatmap" width="600" />
+<img src="./assets/heatmap.svg" alt="Commit heatmap" width="100%" />
 
 <br/>
 
-<img src="https://ghchart.rshah.org/7DAA3F/sherieannsalor" alt="Contribution heatmap" width="560" />
+<img src="https://ghchart.rshah.org/7DAA3F/sherieannsalor" alt="Contribution heatmap" width="90%" />
 
 </div>
