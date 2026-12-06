@@ -10,6 +10,16 @@
 
 <br/><br/>
 
+<img src="./assets/win-socials.svg" alt="Socials" width="100%" />
+
+<br/>
+
+<a href="https://www.facebook.com/ww.sher"><img src="./assets/btn-facebook.svg" alt="Facebook" width="170" /></a>
+<a href="https://www.instagram.com/rxdbsm"><img src="./assets/btn-instagram.svg" alt="Instagram" width="170" /></a>
+<a href="https://www.tiktok.com/@rdblszm"><img src="./assets/btn-tiktok.svg" alt="TikTok" width="170" /></a>
+
+<br/><br/>
+
 <img src="./assets/win-stats.svg" alt="GitHub stats" width="100%" />
 
 <br/>
